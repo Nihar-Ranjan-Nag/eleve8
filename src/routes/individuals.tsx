@@ -720,17 +720,17 @@ function IndividualsPage() {
 
 
 
-    sm:text-[1.15rem]
+    sm:text-[1.25rem]
 
     md:text-[1.25rem]
 
-    lg:text-[1.35rem]
+    lg:text-[2.25rem]
 
   "
 
 >
 
-  For Individuals
+   Get skilled. Get noticed. Get ahead.
 
 </p>
 

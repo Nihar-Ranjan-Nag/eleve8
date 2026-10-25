@@ -1315,17 +1315,7 @@ function HomePage() {
                 sm:gap-3
               "
             >
-              <span
-                className="
-                  h-px
-                  w-6
-                  shrink-0
-                  bg-primary/55
-
-                  min-[390px]:w-8
-                  sm:w-10
-                "
-              />
+               
 
               <span
                 className="
@@ -1340,10 +1330,10 @@ function HomePage() {
                   min-[390px]:text-[0.67rem]
                   sm:text-[0.74rem]
                   md:text-[0.79rem]
-                  lg:text-[0.86rem]
+                  lg:text-[1.10rem]
                 "
               >
-                Skills Today. A Brighter Tomorrow.
+                Building skills. Creating opportunities.
               </span>
             </div>
 
@@ -1368,7 +1358,7 @@ function HomePage() {
                 md:text-[3.8rem]
 
                 lg:text-[4.05rem]
-                xl:text-[4.35rem]
+                xl:text-[4.15rem]
                 2xl:text-[4.6rem]
               "
             >
