@@ -3855,7 +3855,7 @@ className="
       <h2
         className="
           mt-2
-          max-w-[720px]
+          max-w-[780px]
           font-display
           text-[1.35rem]
           font-extrabold
@@ -3868,9 +3868,7 @@ className="
           lg:text-[1.85rem]
         "
       >
-         Training That Creates Impact
-We Train People to Perform, Grow and Succeed
-
+          Prepare students for the companies they want to join.
       </h2>
     </div>
 
