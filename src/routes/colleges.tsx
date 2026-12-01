@@ -500,6 +500,8 @@ return (
 
     lg:translate-y-5
     xl:translate-y-6
+    max-lg:mx-auto
+    max-lg:text-center
   "
 >
             <p
@@ -532,6 +534,7 @@ return (
                 md:text-[2.65rem]
                 lg:text-[2.85rem]
                 xl:text-[3rem]
+                max-lg:mx-auto
               "
             >
               Your students are ready to graduate.{" "}
@@ -549,6 +552,7 @@ return (
                 text-muted-foreground
                 sm:text-[15px]
                 sm:leading-7
+                max-lg:mx-auto
               "
             >
               Elev8 prepares students for the demands of campus recruitment through structured training in aptitude, assessments, technical skills, communication, interviews and company-specific mock drives.
@@ -568,6 +572,9 @@ return (
                 px-5
                 py-4
                 shadow-[0_10px_28px_rgba(15,23,42,0.06)]
+                max-lg:mx-auto
+                max-lg:text-left
+                max-lg:w-full
               "
             >
               <p
@@ -594,8 +601,11 @@ return (
                 flex
                 flex-col
                 gap-3
-                min-[440px]:flex-row
-                min-[440px]:flex-wrap
+                lg:flex-row
+                lg:flex-wrap
+                max-lg:mx-auto
+                max-lg:w-full
+                max-lg:max-w-[600px]
               "
             >
               <Link

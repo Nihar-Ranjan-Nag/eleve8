@@ -697,6 +697,9 @@ function IndividualsPage() {
               xl:translate-x-14
 
               2xl:translate-x-16
+              max-lg:mx-auto
+              max-lg:text-center
+              w-full
 
             "
 
@@ -734,60 +737,29 @@ function IndividualsPage() {
 
 </p>
 
-            <h1
+             <h1
+  className="
+    mt-3
+    text-[clamp(1.35rem,7vw,1.85rem)]
+    font-extrabold
+    leading-[1.05]
+    tracking-[-0.045em]
+    text-foreground
+    text-center
 
-              className="
-
-                mt-3
-
-
-
-                text-[2.15rem]
-
-                font-extrabold
-
-                leading-[0.98]
-
-                tracking-[-0.045em]
-
-
-
-                text-foreground
-
-
-
-                sm:text-[2.65rem]
-
-
-
-                md:text-[3rem]
-
-
-
-                lg:text-[3.15rem]
-
-
-
-                xl:text-[3.45rem]
-
-
-
-                2xl:text-[3.65rem]
-
-              "
-
-            >
-
-              Practical skills for{" "}
-
-              <span className="text-primary">
-
-                real career moments.
-
-              </span>
-
-            </h1>
-
+    sm:text-[2.65rem]
+    md:text-[3rem]
+    lg:text-[3.15rem]
+    lg:text-left
+    xl:text-[3.45rem]
+    2xl:text-[3.65rem]
+  "
+>
+  Practical skills for{" "}
+  <span className="block whitespace-nowrap text-primary lg:inline lg:whitespace-normal">
+    real career moments.
+  </span>
+</h1>
 
 
             <p
@@ -817,6 +789,7 @@ function IndividualsPage() {
                 lg:text-[1.02rem]
 
                 lg:leading-7
+                max-lg:mx-auto
 
               "
 
@@ -873,6 +846,9 @@ function IndividualsPage() {
 
 
                 shadow-sm
+                max-lg:mx-auto
+                max-lg:text-left
+                max-lg:w-full
 
               "
 
@@ -924,9 +900,12 @@ function IndividualsPage() {
 
 
 
-                min-[440px]:flex-row
+                lg:flex-row
 
-                min-[440px]:flex-wrap
+                lg:flex-wrap
+                max-lg:mx-auto
+                max-lg:w-full
+                max-lg:max-w-[600px]
 
               "
 
