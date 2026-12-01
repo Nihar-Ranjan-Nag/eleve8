@@ -3850,19 +3850,7 @@ className="
     "
   >
     <div>
-      <p
-        className="
-          text-[9px]
-          font-extrabold
-          uppercase
-          tracking-[0.18em]
-          text-white/65
-
-          sm:text-[10px]
-        "
-      >
-        From campus to career
-      </p>
+       
 
       <h2
         className="
