@@ -638,9 +638,8 @@ function CorporatesPage() {
                 xl:text-[16px]
               "
             >
-              Practical learning for communication, leadership, AI, digital
-              capability and workplace effectiveness — designed around your
-              people, roles and business priorities.
+              Practical training and development in communication, professional skills, leadership, AI and digital capabilities — aligned with your people, roles and business priorities.
+
             </p>
 
             {/* Highlight card */}
@@ -2533,7 +2532,9 @@ function CorporatesPage() {
           lg:text-[1.85rem]
         "
       >
-        Prepare students for the companies they want to join.
+  Make Learning Work for Your Business.
+Training that translates into workplace performance.
+
       </h2>
     </div>
 

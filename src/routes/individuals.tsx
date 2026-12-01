@@ -3275,8 +3275,8 @@ function IndividualsPage() {
         "
 
       >
+ Build Skills. Advance Your Career.
 
-        Prepare students for the companies they want to join.
 
       </h2>
 

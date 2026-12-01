@@ -15,6 +15,13 @@ import photo13 from "@/assets/photo-13.jpg";
 import photo14 from "@/assets/photo-14.jpg";
 import partnerCollage from "@/assets/partner-collage.png";
 import companyCollage from "@/assets/company-collage.png";
+import communication from "@/assets/org/communication.jpeg";
+import professional from "@/assets/org/professional.jpeg";
+import aiDigital from "@/assets/org/aianddigital.jpeg";
+import leadership from "@/assets/org/leadershipandmanagement.jpeg";
+import technical from "@/assets/org/technical.jpeg";
+import innovation from "@/assets/org/innovationandproblem.jpeg";
+
 
 export const logoUrl = logo;
 
@@ -38,12 +45,13 @@ export const photos = {
 } as const;
 
 export const remoteImages = {
-  communication: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85",
-  professional: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=85",
-  aiDigital: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=85",
-  leadership: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1400&q=85",
-  technical: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1400&q=85",
-  innovation: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85",
+  communication: communication,
+  professional: professional,
+  aiDigital: aiDigital,
+  leadership: leadership,
+  technical: technical,
+  innovation: innovation,
+
   publicSpeaking: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1400&q=85",
   career: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=85",
   interview: "https://images.unsplash.com/photo-1565688534245-05d6b5be184a?auto=format&fit=crop&w=1400&q=85",

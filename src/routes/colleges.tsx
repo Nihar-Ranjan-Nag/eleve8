@@ -551,10 +551,8 @@ return (
                 sm:leading-7
               "
             >
-              Elev8 is a placement-readiness and employability training partner
-              for colleges. We prepare students for the actual stages of
-              recruitment — assessments, aptitude, technical rounds,
-              communication, interviews and mock drives.
+              Elev8 prepares students for the demands of campus recruitment through structured training in aptitude, assessments, technical skills, communication, interviews and company-specific mock drives.
+
             </p>
 
             <div
@@ -3872,7 +3870,9 @@ className="
           lg:text-[1.85rem]
         "
       >
-        Prepare students for the companies they want to join.
+         Training That Creates Impact
+We Train People to Perform, Grow and Succeed
+
       </h2>
     </div>
 

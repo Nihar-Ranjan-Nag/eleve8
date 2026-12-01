@@ -1362,12 +1362,12 @@ function HomePage() {
                 2xl:text-[4.6rem]
               "
             >
-              Helping People
+               Training People.
               <span className="block">
-                Become Their
+                  Transforming
               </span>
               <span className="block text-primary">
-                Best at Work.
+                 Performance.
               </span>
             </h1>
 
@@ -1390,13 +1390,13 @@ function HomePage() {
                 md:max-w-[620px]
 
                 lg:mt-6
-                lg:max-w-[590px]
+                lg:max-w-[500px]
                 lg:text-[1.02rem]
                 lg:leading-8
               "
             >
-              Practical learning that helps people communicate better,
-              grow with confidence, and perform when it matters most.
+               Practical training and development solutions that help organisations build stronger teams and educational institutions prepare students for successful careers.
+
             </p>
 
             {/* Signature benefits — single line on mobile */}
@@ -7184,7 +7184,9 @@ function HomePage() {
           lg:text-[1.85rem]
         "
       >
-        Prepare students for the companies they want to join.
+         Training That Creates Impact
+We Train People to Perform, Grow and Succeed
+
       </h2>
     </div>
 
