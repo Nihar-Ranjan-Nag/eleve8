@@ -538,7 +538,7 @@ return (
               "
             >
               Your students are ready to graduate.{" "}
-              <span className="text-primary">
+              <br></br><span className="text-primary">
                 Are they ready to get hired?
               </span>
             </h1>

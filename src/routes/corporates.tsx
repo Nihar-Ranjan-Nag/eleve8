@@ -616,7 +616,7 @@ function CorporatesPage() {
             >
               Build a workforce{" "}
               <span className="text-primary">
-                ready for what’s next.
+                ready for what’s next
               </span>
             </h1>
 
@@ -2502,24 +2502,10 @@ function CorporatesPage() {
     "
   >
     <div>
-      <p
-        className="
-          text-[9px]
-          font-extrabold
-          uppercase
-          tracking-[0.18em]
-          text-white/65
-
-          sm:text-[10px]
-        "
-      >
-        From campus to career
-      </p>
-
-      <h2
+       <h2
         className="
           mt-2
-          max-w-[720px]
+          max-w-[820px]
           font-display
           text-[1.35rem]
           font-extrabold
@@ -2532,7 +2518,28 @@ function CorporatesPage() {
           lg:text-[1.85rem]
         "
       >
-  Make Learning Work for Your Business.
+   
+ Make Learning Work for Your Business.
+
+      </h2>
+
+      <h2
+        className="
+          mt-2
+          max-w-[820px]
+          font-display
+          text-[1.35rem]
+          font-extrabold
+          leading-[1.08]
+          tracking-[-0.035em]
+          text-white
+
+          sm:text-[1.55rem]
+          md:text-[1.7rem]
+          lg:text-[1.85rem]
+        "
+      >
+   
 Training that translates into workplace performance.
 
       </h2>

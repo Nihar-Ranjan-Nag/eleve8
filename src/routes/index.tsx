@@ -1362,12 +1362,12 @@ function HomePage() {
                 2xl:text-[4.6rem]
               "
             >
-               Training People.
+               Training People
               <span className="block">
                   Transforming
               </span>
               <span className="block text-primary">
-                 Performance.
+                 Performance
               </span>
             </h1>
 
@@ -7154,19 +7154,7 @@ function HomePage() {
     "
   >
     <div>
-      <p
-        className="
-          text-[9px]
-          font-extrabold
-          uppercase
-          tracking-[0.18em]
-          text-white/65
-
-          sm:text-[10px]
-        "
-      >
-        From campus to career
-      </p>
+      
 
       <h2
         className="
@@ -7184,8 +7172,28 @@ function HomePage() {
           lg:text-[1.85rem]
         "
       >
-         Training That Creates Impact
-We Train People to Perform, Grow and Succeed
+         Training That Creates Impact.
+ 
+
+      </h2>
+      <h2
+        className="
+          mt-2
+          max-w-[720px]
+          font-display
+          text-[1.35rem]
+          font-extrabold
+          leading-[1.08]
+          tracking-[-0.035em]
+          text-white
+
+          sm:text-[1.55rem]
+          md:text-[1.7rem]
+          lg:text-[1.85rem]
+        "
+      >
+         
+We Train People to Perform, Grow and Succeed.
 
       </h2>
     </div>
