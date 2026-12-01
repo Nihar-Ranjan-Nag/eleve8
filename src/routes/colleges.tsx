@@ -497,9 +497,7 @@ return (
     z-20
     w-full
     max-w-[640px]
-
-    lg:translate-y-5
-    xl:translate-y-6
+ 
     max-lg:mx-auto
     max-lg:text-center
   "
@@ -559,7 +557,41 @@ return (
 
             </p>
 
-            
+            <div
+              className="
+                mt-5
+                max-w-[450px]
+                rounded-[18px]
+                border
+                border-border
+                border-l-[5px]
+                border-l-primary
+                bg-white
+                px-5
+                py-4
+                shadow-[0_10px_28px_rgba(15,23,42,0.06)]
+                max-lg:mx-auto
+                max-lg:text-left
+                max-lg:w-full
+              "
+            >
+              <p
+                className="
+                  font-display
+                  text-[14px]
+                  font-extrabold
+                  leading-5
+                  text-foreground
+                  sm:text-[15px]
+                "
+              >
+                Turn campus talent into placement-ready talent.
+              </p>
+
+              <p className="mt-1 text-[12px] leading-5 text-muted-foreground">
+                Structured. Measurable. Recruitment-focused.
+              </p>
+            </div>
 
             <div
               className="
