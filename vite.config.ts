@@ -10,6 +10,9 @@ export default defineConfig({
     tsconfigPaths({ projects: ["./tsconfig.json"] }),
     tanstackStart({
       server: { entry: "server" },
+      spa: {
+        enabled: true,
+      },
     }),
     nitro(),
     tailwindcss(),

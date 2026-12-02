@@ -3380,1611 +3380,279 @@ function HomePage() {
 
 
 
-      <section
-
-
-
-        className="
-
-
-
-          relative
-
-
-
-          overflow-hidden
-
-
-
-          border-b
-
-
-
-          border-border
-
-
-
-          bg-[linear-gradient(180deg,#fffdfb_0%,#fff8f5_48%,#ffffff_100%)]
-
-
-
-        "
-
-
-
-      >
-
-
-
-        {/* soft decorative background */}
-
-
-
-        <div
-
-
-
-          className="
-
-
-
-            pointer-events-none
-
-
-
-            absolute
-
-
-
-            inset-0
-
-
-
-            bg-[radial-gradient(circle_at_12%_10%,rgba(190,0,60,0.055),transparent_28%),radial-gradient(circle_at_88%_20%,rgba(59,130,246,0.06),transparent_30%)]
-
-
-
-          "
-
-
-
-        />
-
-
-
-
-
-
-
-        <div
-
-
-
-          className="
-
-
-
-            container-page
-
-
-
-            relative
-
-
-
-            z-10
-
-
-
-            py-12
-
-
-
-            sm:py-14
-
-
-
-            md:py-16
-
-
-
-            lg:py-20
-
-
-
-          "
-
-
-
-        >
-
-
-
-          {/* SECTION INTRO */}
-
-
-
-          <div
-
-
-
-            className="
-
-
-
-              mx-auto
-
-
-
-              max-w-[900px]
-
-
-
-              text-center
-
-
-
-            "
-
-
-
+      <section className="relative overflow-hidden border-b border-border bg-[linear-gradient(180deg,#fffdfb_0%,#fff8f5_48%,#ffffff_100%)]">
+
+  {/* Decorative background */}
+  <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_12%_10%,rgba(190,0,60,0.055),transparent_28%),radial-gradient(circle_at_88%_20%,rgba(59,130,246,0.06),transparent_30%)]" />
+
+  <div className="container-page relative z-10 py-10 sm:py-14 md:py-16 lg:py-20">
+
+    {/* SECTION INTRO */}
+    <div className="mx-auto max-w-[900px] text-center">
+
+      <div className="inline-flex items-center gap-2 rounded-full border border-primary/15 bg-white/85 px-4 py-2 text-[10px] font-extrabold uppercase tracking-[0.2em] text-primary shadow-sm backdrop-blur-sm sm:text-[11px]">
+        <Sparkles className="size-3.5" />
+        Core capability areas
+      </div>
+
+      <h2 className="mt-3 text-[1.7rem] font-extrabold leading-[1.1] tracking-[-0.04em] text-[#0b1020] sm:text-[2rem] md:text-[2.2rem] lg:text-[2.45rem]">
+        Skills people can{" "}
+        <span className="text-primary">actually use.</span>
+      </h2>
+
+      <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-muted-foreground sm:text-[0.98rem] sm:leading-7">
+        Practical capability building for the moments that matter — from
+        communication and leadership to AI-enabled workplace performance.
+      </p>
+
+    </div>
+
+    {/* CAPABILITY CARDS */}
+    <div
+      ref={capabilityRef}
+      className="mx-auto mt-7 grid max-w-[1240px] grid-cols-1 gap-5 sm:mt-10 md:grid-cols-2 lg:grid-cols-3 lg:gap-6"
+    >
+      {capabilityCards.map((card) => {
+        const Icon = card.icon;
+
+        return (
+          <article
+            key={card.title}
+            tabIndex={0}
+            className="elev8-capability-card reveal-child group relative isolate flex min-w-0 flex-col overflow-hidden rounded-[1.5rem] border border-border/80 bg-white shadow-[0_12px_30px_rgba(15,23,42,0.07)] outline-none transition-shadow duration-500 focus-visible:ring-2 focus-visible:ring-primary/50 sm:rounded-[1.75rem]"
           >
 
-
-
-            <div
-
-
-
-              className="
-
-
-
-                inline-flex
-
-
-
-                items-center
-
-
-
-                gap-2
-
-
-
-                rounded-full
-
-
-
-                border
-
-
-
-                border-primary/15
-
-
-
-                bg-white/85
-
-
-
-                px-4
-
-
-
-                py-2
-
-
-
-                text-[10px]
-
-
-
-                font-extrabold
-
-
-
-                uppercase
-
-
-
-                tracking-[0.2em]
-
-
-
-                text-primary
-
-
-
-                shadow-sm
-
-
-
-                backdrop-blur-sm
-
-
-
-                sm:text-[11px]
-
-
-
-              "
-
-
-
-            >
-
-
-
-              <Sparkles className="size-3.5" />
-
-
-
-              Core capability areas
-
-
+            {/* RESPONSIVE IMAGE */}
+            <div className="elev8-capability-image relative w-full overflow-hidden bg-[#f4f1ee]"
+              data-capability={card.title}>
+
+              <img
+                src={card.image}
+                alt={card.title}
+                loading="lazy"
+                decoding="async"
+                className="block h-full w-full object-cover"
+              />
+
+              <div className="elev8-capability-gradient pointer-events-none absolute inset-0" />
 
             </div>
 
+            {/* CONTENT PANEL */}
+            <div className="elev8-capability-panel relative z-20 flex flex-1 flex-col bg-white">
 
+              {/* CARD HEADER */}
+              <div className="elev8-capability-heading flex items-center gap-3 px-4 py-4 sm:px-5">
 
+                <div className="flex size-10 shrink-0 items-center justify-center rounded-2xl bg-accent text-primary sm:size-11">
+                  <Icon className="size-5" />
+                </div>
 
+                <div className="min-w-0">
 
+                  <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-primary/80">
+                    Capability area
+                  </p>
 
+                  <h3 className="mt-1 text-[1.15rem] font-extrabold leading-tight tracking-[-0.03em] text-[#0b1020] sm:text-xl">
+                    {card.title}
+                  </h3>
 
-            <h2
+                </div>
 
+              </div>
 
+              {/* CARD DESCRIPTION */}
+              <div className="flex flex-1 flex-col px-4 pb-4 sm:px-5 sm:pb-5">
 
-              className="
+                <p className="text-[0.9rem] leading-[1.65] text-muted-foreground sm:text-sm sm:leading-6">
+                  {card.text}
+                </p>
 
+                {/* CARD FOOTER */}
+                <div className="mt-auto pt-4">
 
+                  <div className="flex items-center justify-between gap-3 border-t border-border/70 pt-3">
 
-                 mt-3
+                    <span className="text-[9px] font-extrabold uppercase tracking-[0.13em] text-[#0b1020]/50 sm:text-[10px]">
+                      Practical • Applied • Relevant
+                    </span>
 
-
-
-                text-[1.7rem]
-
-
-
-                font-extrabold
-
-
-
-                leading-[1]
-
-
-
-                tracking-[-0.04em]
-
-
-
-                text-[#0b1020]
-
-
-
-                sm:text-[2rem]
-
-
-
-                md:text-[2.2rem]
-
-
-
-                lg:text-[2.45rem]
-
-
-
-              "
-
-
-
-            >
-
-
-
-              Skills people can <span className="text-primary">actually use.</span>
-
-
-
-            </h2>
-
-
-
-
-
-
-
-            <p
-
-
-
-              className="
-
-
-
-                mx-auto
-
-
-
-                mt-4
-
-
-
-                max-w-2xl
-
-
-
-                text-sm
-
-
-
-                leading-6
-
-
-
-                text-muted-foreground
-
-
-
-                sm:text-[0.98rem]
-
-
-
-                sm:leading-7
-
-
-
-              "
-
-
-
-            >
-
-
-
-              Practical capability building for the moments that matter — from
-
-
-
-              communication and leadership to AI-enabled workplace performance.
-
-
-
-            </p>
-
-
-
-          </div>
-
-
-
-
-
-
-
-          {/* CAPABILITY CARDS */}
-
-
-
-          <div
-
-
-
-            ref={capabilityRef}
-
-
-
-            className="
-
-
-
-              mx-auto
-
-
-
-              mt-9
-
-
-
-              grid
-
-
-
-              max-w-[1240px]
-
-
-
-              gap-5
-
-
-
-              sm:mt-10
-
-
-
-              md:grid-cols-2
-
-
-
-              lg:grid-cols-3
-
-
-
-              lg:gap-6
-
-
-
-            "
-
-
-
-          >
-
-
-
-            {capabilityCards.map((card) => {
-
-
-
-              const Icon = card.icon;
-
-
-
-
-
-
-
-              return (
-
-
-
-                <article
-
-
-
-                  key={card.title}
-
-
-
-                  className="
-
-
-
-                    reveal-child
-
-
-
-                    group
-
-
-
-                    relative
-
-
-
-                    isolate
-
-
-
-                    h-[430px]
-
-
-
-                    overflow-hidden
-
-
-
-                    rounded-[1.75rem]
-
-
-
-                    border
-
-
-
-                    border-border/80
-
-
-
-                    bg-white
-
-
-
-                    shadow-[0_16px_36px_rgba(15,23,42,0.08)]
-
-
-
-                    transition-all
-
-
-
-                    duration-500
-
-
-
-                    hover:-translate-y-1
-
-
-
-                    hover:shadow-[0_22px_50px_rgba(15,23,42,0.13)]
-
-
-
-                    sm:h-[450px]
-
-
-
-                    md:h-[470px]
-
-
-
-                    lg:h-[490px]
-
-
-
-                  "
-
-
-
-                >
-
-
-
-                  {/* FULL IMAGE */}
-
-
-
-                  <img
-
-
-
-                    src={card.image}
-
-
-
-                    alt={card.title}
-
-
-
-                    className="
-
-
-
-                      absolute
-
-
-
-                      inset-0
-
-
-
-                      h-full
-
-
-
-                      w-full
-
-
-
-                      object-cover
-
-
-
-                      object-center
-
-
-
-                      transition-all
-
-
-
-                      duration-700
-
-
-
-                      ease-out
-
-
-
-                      group-hover:scale-[1.035]
-
-
-
-                      group-hover:brightness-[0.72]
-
-
-
-                    "
-
-
-
-                  />
-
-
-
-
-
-
-
-                  {/* subtle image depth */}
-
-
-
-                  <div
-
-
-
-                    className="
-
-
-
-                      pointer-events-none
-
-
-
-                      absolute
-
-
-
-                      inset-0
-
-
-
-                      bg-gradient-to-t
-
-
-
-                      from-black/50
-
-
-
-                      via-black/5
-
-
-
-                      to-black/0
-
-
-
-                      transition-all
-
-
-
-                      duration-500
-
-
-
-                      group-hover:from-black/60
-
-
-
-                    "
-
-
-
-                  />
-
-
-
-
-
-
-
-                  {/* INITIAL TITLE - desktop hover state */}
-
-
-
-                  <div
-
-
-
-                    className="
-
-
-
-                      pointer-events-none
-
-
-
-                      absolute
-
-
-
-                      inset-x-0
-
-
-
-                      bottom-0
-
-
-
-                      z-10
-
-
-
-                      hidden
-
-
-
-                      px-5
-
-
-
-                      pb-5
-
-
-
-                      transition-all
-
-
-
-                      duration-500
-
-
-
-                      md:block
-
-
-
-                      group-hover:translate-y-3
-
-
-
-                      group-hover:opacity-0
-
-
-
-                    "
-
-
-
-                  >
-
-
-
-                    <div
-
-
-
-                      className="
-
-
-
-                        inline-flex
-
-
-
-                        items-center
-
-
-
-                        gap-3
-
-
-
-                        rounded-2xl
-
-
-
-                        bg-white/95
-
-
-
-                        px-4
-
-
-
-                        py-3
-
-
-
-                        shadow-lg
-
-
-
-                        backdrop-blur-md
-
-
-
-                      "
-
-
-
+                    <span
+                      aria-hidden="true"
+                      className="flex size-9 shrink-0 items-center justify-center rounded-full bg-primary text-white shadow-[0_8px_18px_rgba(190,0,60,0.22)] transition-transform duration-300 group-hover:translate-x-1"
                     >
-
-
-
-                      <span
-
-
-
-                        className="
-
-
-
-                          flex
-
-
-
-                          size-10
-
-
-
-                          shrink-0
-
-
-
-                          items-center
-
-
-
-                          justify-center
-
-
-
-                          rounded-xl
-
-
-
-                          bg-accent
-
-
-
-                          text-primary
-
-
-
-                        "
-
-
-
-                      >
-
-
-
-                        <Icon className="size-5" />
-
-
-
-                      </span>
-
-
-
-
-
-
-
-                      <h3
-
-
-
-                        className="
-
-
-
-                          text-base
-
-
-
-                          font-extrabold
-
-
-
-                          leading-tight
-
-
-
-                          text-[#0b1020]
-
-
-
-                          lg:text-[1.05rem]
-
-
-
-                        "
-
-
-
-                      >
-
-
-
-                        {card.title}
-
-
-
-                      </h3>
-
-
-
-                    </div>
-
-
+                      <ArrowRight className="size-4" />
+                    </span>
 
                   </div>
 
-
-
-
-
-
-
-                  {/* SLIDING WHITE PANEL
-
-
-
-                      Mobile/tablet: visible by default (no hover dependency)
-
-
-
-                      Desktop: starts collapsed, slides up on hover/focus */}
-
-
-
-                  <div
-
-
-
-                    className="
-
-
-
-                      absolute
-
-
-
-                      inset-x-0
-
-
-
-                      bottom-0
-
-
-
-                      z-20
-
-
-
-                      bg-white/97
-
-
-
-                      px-5
-
-
-
-                      pb-5
-
-
-
-                      pt-5
-
-
-
-                      shadow-[0_-16px_40px_rgba(15,23,42,0.12)]
-
-
-
-                      backdrop-blur-md
-
-
-
-                      transition-transform
-
-
-
-                      duration-500
-
-
-
-                      ease-[cubic-bezier(0.22,1,0.36,1)]
-
-
-
-
-
-
-
-                      sm:px-6
-
-
-
-                      sm:pb-6
-
-
-
-                      sm:pt-6
-
-
-
-
-
-
-
-                      md:translate-y-[calc(100%-82px)]
-
-
-
-                      md:group-hover:translate-y-0
-
-
-
-                      md:group-focus-within:translate-y-0
-
-
-
-                    "
-
-
-
-                  >
-
-
-
-                    <div className="flex items-start gap-3">
-
-
-
-                      <div
-
-
-
-                        className="
-
-
-
-                          flex
-
-
-
-                          size-11
-
-
-
-                          shrink-0
-
-
-
-                          items-center
-
-
-
-                          justify-center
-
-
-
-                          rounded-2xl
-
-
-
-                          bg-accent
-
-
-
-                          text-primary
-
-
-
-                        "
-
-
-
-                      >
-
-
-
-                        <Icon className="size-5" />
-
-
-
-                      </div>
-
-
-
-
-
-
-
-                      <div className="min-w-0">
-
-
-
-                        <p
-
-
-
-                          className="
-
-
-
-                            text-[10px]
-
-
-
-                            font-extrabold
-
-
-
-                            uppercase
-
-
-
-                            tracking-[0.18em]
-
-
-
-                            text-primary/80
-
-
-
-                          "
-
-
-
-                        >
-
-
-
-                          Capability area
-
-
-
-                        </p>
-
-
-
-
-
-
-
-                        <h3
-
-
-
-                          className="
-
-
-
-                            mt-1
-
-
-
-                            text-xl
-
-
-
-                            font-extrabold
-
-
-
-                            leading-tight
-
-
-
-                            tracking-[-0.03em]
-
-
-
-                            text-[#0b1020]
-
-
-
-                          "
-
-
-
-                        >
-
-
-
-                          {card.title}
-
-
-
-                        </h3>
-
-
-
-                      </div>
-
-
-
-                    </div>
-
-
-
-
-
-
-
-                    <p
-
-
-
-                      className="
-
-
-
-                        mt-4
-
-
-
-                        text-sm
-
-
-
-                        leading-6
-
-
-
-                        text-muted-foreground
-
-
-
-                      "
-
-
-
-                    >
-
-
-
-                      {card.text}
-
-
-
-                    </p>
-
-
-
-
-
-
-
-                    <div
-
-
-
-                      className="
-
-
-
-                        mt-5
-
-
-
-                        flex
-
-
-
-                        items-center
-
-
-
-                        justify-between
-
-
-
-                        border-t
-
-
-
-                        border-border/70
-
-
-
-                        pt-4
-
-
-
-                      "
-
-
-
-                    >
-
-
-
-                      <span
-
-
-
-                        className="
-
-
-
-                          text-[11px]
-
-
-
-                          font-extrabold
-
-
-
-                          uppercase
-
-
-
-                          tracking-[0.15em]
-
-
-
-                          text-[#0b1020]/50
-
-
-
-                        "
-
-
-
-                      >
-
-
-
-                        Practical • Applied • Relevant
-
-
-
-                      </span>
-
-
-
-
-
-
-
-                      <span
-
-
-
-                        className="
-
-
-
-                          flex
-
-
-
-                          size-9
-
-
-
-                          items-center
-
-
-
-                          justify-center
-
-
-
-                          rounded-full
-
-
-
-                          bg-primary
-
-
-
-                          text-white
-
-
-
-                          shadow-[0_8px_18px_rgba(190,0,60,0.22)]
-
-
-
-                          transition-transform
-
-
-
-                          duration-300
-
-
-
-                          group-hover:translate-x-1
-
-
-
-                        "
-
-
-
-                      >
-
-
-
-                        <ArrowRight className="size-4" />
-
-
-
-                      </span>
-
-
-
-                    </div>
-
-
-
-                  </div>
-
-
-
-                </article>
-
-
-
-              );
-
-
-
-            })}
-
-
-
-          </div>
-
-
-
-
-
-
-
-          <div
-
-
-
-            className="
-
-
-
-              mt-8
-
-
-
-              flex
-
-
-
-              justify-center
-
-
-
-              sm:mt-10
-
-
-
-            "
-
-
-
-          >
-
-
-
-            <Link
-
-
-
-              to="/corporates"
-
-
-
-              className="
-
-
-
-                inline-flex
-
-
-
-                min-h-[44px]
-
-
-
-                items-center
-
-
-
-                justify-center
-
-
-
-                gap-2
-
-
-
-                rounded-full
-
-
-
-                border
-
-
-
-                border-primary/25
-
-
-
-                bg-white
-
-
-
-                px-6
-
-
-
-                py-3
-
-
-
-                text-sm
-
-
-
-                font-extrabold
-
-
-
-                text-primary
-
-
-
-                shadow-sm
-
-
-
-                transition-all
-
-
-
-                duration-300
-
-
-
-                hover:-translate-y-0.5
-
-
-
-                hover:border-primary
-
-
-
-                hover:bg-accent
-
-
-
-              "
-
-
-
-            >
-
-
-
-              See all six capability areas
-
-
-
-              <ArrowRight className="size-4" />
-
-
-
-            </Link>
-
-
-
-          </div>
-
-
-
-        </div>
-
-
-
-      </section>
+                </div>
+
+              </div>
+
+            </div>
+
+          </article>
+        );
+      })}
+    </div>
+
+    {/* VIEW ALL BUTTON */}
+    <div className="mt-7 flex justify-center sm:mt-10">
+
+      <Link
+        to="/corporates"
+        className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-primary/25 bg-white px-6 py-3 text-sm font-extrabold text-primary shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-primary hover:bg-accent"
+      >
+        See all six capability areas
+        <ArrowRight className="size-4" />
+      </Link>
+
+    </div>
+
+  </div>
+
+  {/* RESPONSIVE CARD STYLES */}
+  <style>{`
+
+    /* Mobile and tablet */
+    .elev8-capability-card {
+      height: auto;
+    }
+
+    .elev8-capability-image {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .elev8-capability-image img {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* Mobile/tablet focal points — keep people visible */
+    .elev8-capability-image[data-capability="Communication Skills"] img {
+      object-position: center 75%;
+    }
+
+    .elev8-capability-image[data-capability="Leadership & Management"] img {
+      object-position: center 55%;
+    }
+
+    .elev8-capability-gradient {
+      opacity: 0;
+    }
+
+    .elev8-capability-panel {
+      position: relative;
+      transform: none;
+    }
+
+    /* Desktop with mouse/hover support */
+    @media (min-width: 1024px)
+      and (hover: hover)
+      and (pointer: fine) {
+
+      .elev8-capability-card {
+        height: 490px;
+        transition:
+          transform 0.5s ease,
+          box-shadow 0.5s ease;
+      }
+
+      .elev8-capability-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 22px 50px rgba(15, 23, 42, 0.13);
+      }
+
+      .elev8-capability-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        aspect-ratio: auto;
+      }
+
+      .elev8-capability-image img,
+      .elev8-capability-image[data-capability] img {
+        object-fit: cover;
+        object-position: center;
+        transition:
+          transform 0.7s ease,
+          filter 0.7s ease;
+      }
+
+      .elev8-capability-gradient {
+        opacity: 1;
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.4),
+          rgba(0, 0, 0, 0.04) 45%,
+          transparent
+        );
+        transition: opacity 0.5s ease;
+      }
+
+      .elev8-capability-panel {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(12px);
+        transform: translateY(calc(100% - 82px));
+        transition: transform 0.5s
+          cubic-bezier(0.22, 1, 0.36, 1);
+        box-shadow: 0 -16px 40px rgba(15, 23, 42, 0.10);
+      }
+
+      .elev8-capability-heading {
+        height: 82px;
+        flex-shrink: 0;
+      }
+
+      .elev8-capability-card:hover
+      .elev8-capability-panel,
+
+      .elev8-capability-card:focus-within
+      .elev8-capability-panel {
+        transform: translateY(0);
+      }
+
+      .elev8-capability-card:hover
+      .elev8-capability-image img,
+
+      .elev8-capability-card:focus-within
+      .elev8-capability-image img {
+        transform: scale(1.035);
+        filter: brightness(0.75);
+      }
+
+    }
+
+    /* Reduced motion accessibility */
+    @media (prefers-reduced-motion: reduce) {
+
+      .elev8-capability-card,
+      .elev8-capability-image img,
+      .elev8-capability-panel {
+        transition: none !important;
+      }
+
+    }
+
+  `}</style>
+
+</section>
 
 
 
